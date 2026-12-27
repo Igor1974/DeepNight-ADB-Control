@@ -17,6 +17,12 @@
 <p align="center">
   <img src="assets/banner.png" width="420" alt="DeepNight ADB Control Banner" />
 </p>
+<p align="center">
+  <a href="https://github.com/Igor1974/DeepNight-ADB-Control/releases/download/v1.0.0/DeepNight-Ecosystem-Promo-1080p.mp4">
+    <b>▶ Смотреть видеообзор Экосистемы DeepNight (Full HD 1080p, без YouTube)</b>
+  </a>
+</p>
+
 
 ---
 
